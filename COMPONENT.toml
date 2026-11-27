@@ -1,0 +1,5 @@
+[component]
+name = "SigmaOS-ggplot2"
+version = "0.1.0"
+category = "eda"
+description = "SigmaOS ggplot2 — grammar of graphics declarative plotting"
