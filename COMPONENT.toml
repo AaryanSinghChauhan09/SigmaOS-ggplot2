@@ -3,3 +3,9 @@ name = "SigmaOS-ggplot2"
 version = "0.1.0"
 category = "eda"
 description = "SigmaOS ggplot2 — grammar of graphics declarative plotting"
+
+[consolidation]
+status = "consolidated"
+into = "SigmaOS-launch"
+date = "2026-12-07"
+note = "Generated scaffold stub; working implementation already exists in SigmaOS-launch. Repo archived (reversible via unarchive)."
