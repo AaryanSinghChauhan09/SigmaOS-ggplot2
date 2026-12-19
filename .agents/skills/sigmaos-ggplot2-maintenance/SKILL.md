@@ -1,6 +1,6 @@
 ---
 name: sigmaos-ggplot2-maintenance
-description: Maintain SigmaOS-ggplot2 (system): SigmaOS ggplot2 — grammar of graphics declarative plotting
+description: "Maintain SigmaOS-ggplot2 (system): SigmaOS ggplot2 — grammar of graphics declarative plotting"
 ---
 
 # SigmaOS-ggplot2 Maintenance & Parity Skill
