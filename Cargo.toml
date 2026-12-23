@@ -3,6 +3,7 @@ name = "sigmaos_ggplot2"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-ggplot2"
 description = "SigmaOS ggplot2 — grammar of graphics declarative plotting"
 
 [[bin]]
