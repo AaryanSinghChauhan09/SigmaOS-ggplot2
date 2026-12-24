@@ -1,10 +1,10 @@
 # SigmaOS-ggplot2
 
-SigmaOS ggplot2 — grammar of graphics declarative plotting
+Ggplot2 — grammar of graphics declarative plotting
 
 ## Overview
 
-`SigmaOS-ggplot2` — SigmaOS ggplot2 — grammar of graphics declarative plotting. It follows the fleet-wide
+`SigmaOS-ggplot2` — Ggplot2 — grammar of graphics declarative plotting. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

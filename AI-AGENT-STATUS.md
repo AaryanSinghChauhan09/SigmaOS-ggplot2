@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-ggplot2
-- **Description:** SigmaOS ggplot2 — grammar of graphics declarative plotting
+- **Description:** Ggplot2 — grammar of graphics declarative plotting
 - **Implementation:** Rust — 2 source file(s), ~384 LOC + 1 shell script(s), ~79 LOC
 - **Language:** rust · **Maturity:** Consolidated
 - **Tests:** no `tests/` dir · **CI workflows:** 1

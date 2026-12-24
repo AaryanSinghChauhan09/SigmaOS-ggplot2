@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS ggplot2 — grammar of graphics declarative plotting
+- **Description:** Ggplot2 — grammar of graphics declarative plotting
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-ggplot2` · Version `0.1.0` · Kind `-ggplot2` · Category `eda`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

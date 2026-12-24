@@ -1,6 +1,6 @@
 # SigmaOS-ggplot2
 
-- **Description:** SigmaOS ggplot2 — grammar of graphics declarative plotting
+- **Description:** Ggplot2 — grammar of graphics declarative plotting
 - **Language:** Rust · **Maturity:** Consolidated
 - **Implementation:** Rust crate — 2 source file(s), ~384 non-empty LOC
 - **Tests:** inline/unit tests detected

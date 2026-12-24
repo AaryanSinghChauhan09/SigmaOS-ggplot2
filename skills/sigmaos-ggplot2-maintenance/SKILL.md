@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-ggplot2` code, tests, manifests, or d
 |-------|-------|
 | **Name** | `SigmaOS-ggplot2` |
 | **Kebab** | `ggplot2` |
-| **Description** | SigmaOS ggplot2 — grammar of graphics declarative plotting |
+| **Description** | Ggplot2 — grammar of graphics declarative plotting |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | eda |

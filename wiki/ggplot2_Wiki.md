@@ -1,6 +1,6 @@
 # SigmaOS-ggplot2 Component Wiki
 
-SigmaOS ggplot2 — grammar of graphics declarative plotting
+Ggplot2 — grammar of graphics declarative plotting
 
 ## Overview
 
